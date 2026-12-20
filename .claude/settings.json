@@ -5,7 +5,7 @@
   },
   "hooks": {
     "PreToolUse": [
-      { "matcher": "Bash", "hooks": [ { "type": "command", "command": "sh .claude/hooks/check-commit-message.sh" } ] }
+      { "matcher": "Bash", "hooks": [ { "type": "command", "command": "sh .claude/hooks/check-commit-message.sh" }, { "type": "command", "command": "perl \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-commit-scope.pl\"" } ] }
     ]
   }
 }
